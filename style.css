@@ -1,0 +1,647 @@
+.clear {
+    clear: both;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    background-color: #fbfbfc;
+    padding: 5rem 1.5rem;
+}
+
+.header-section {
+    width: 70%;
+    margin: auto;
+}
+
+
+
+.header-content {
+    width: 50%;
+    float: left;
+    margin-right: 40px;
+}
+
+.header-section h1 {
+    color: black;
+    font-size: 3.75rem;
+    font-weight: bold;
+    line-height: 1.5em;
+    width: 80%;
+    margin: 0;
+}
+
+.header-section p {
+    color: #4a5565;
+    font-size: 1.25rem;
+    line-height: 2em;
+    width: 90%;
+}
+
+
+.header-image {
+    width: 30%;
+    float: left;
+    margin-left: 40px;
+}
+
+.header-image img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.first-btn {
+    padding: 1rem 2rem;
+    border-radius: 0.6rem;
+    border: none;
+    font-size: 1.2rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin-right: 1rem;
+    color: white;
+    background-color: black;
+}
+
+.second-btn {
+    padding: 1rem 2rem;
+    border-radius: 0.6rem;
+    border: none;
+    font-size: 1.2rem;
+    font-weight: 500;
+    cursor: pointer;
+    color: black;
+    background-color: white;
+    border: 2px solid #4a5565;
+}
+
+
+
+.main-header {
+    width: 70%;
+    margin: auto;
+    padding-top: 5rem;
+    text-align: center;
+}
+
+.member-header {
+    padding-top: 5rem;
+    text-align: center;
+}
+
+.main-header-content h2 {
+    font-size: 2.25rem;
+    font-weight: bold;
+    line-height: 1.5em;
+    color: black;
+    margin: 0 0 1.5rem;
+    text-align: center;
+}
+
+.member-header-content h2 {
+    font-size: 2.25rem;
+    margin: 0 0 1.5rem;
+    text-align: center;
+}
+
+.member-header-content p {
+    font-size: 1.25rem;
+}
+
+.main-header-content p {
+    font-size: 1.25rem;
+    color: #4a5565;
+    width: 60%;
+    margin: auto;
+    line-height: 1.5em;
+    text-align: center;
+}
+
+.cards {
+    width: 70%;
+    margin: auto;
+    margin-top: 5rem;
+}
+
+
+.card {
+    float: left;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    width: 28%;
+    height: 18rem;
+    margin-right: 4rem;
+    text-align: center;
+}
+
+
+.card:last-child {
+    margin-right: 0;
+}
+
+.card-1 {
+    background-color: #dbeafe;
+}
+
+.card-2 {
+    background-color: #d0fae5;
+}
+
+.card-3 {
+    background-color: #f3e8ff;
+}
+
+
+.box-1 {
+    width: 20%;
+    height: 25%;
+    background-color: #155dfc;
+    margin: auto;
+    margin-block: 2rem;
+    border-radius: 0.75rem;
+    position: relative;
+}
+
+.box-1::after {
+    content: "";
+    width: 50%;
+    height: 50%;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 0.7rem;
+}
+
+.circle {
+    width: 20%;
+    height: 25%;
+    background-color: #009966;
+    margin: auto;
+    margin-block: 2rem;
+    border-radius: 0.75rem;
+    position: relative;
+}
+
+.circle::after {
+    content: "";
+    width: 50%;
+    height: 50%;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+}
+
+.square {
+    width: 20%;
+    height: 25%;
+    background-color: #9810fa;
+    position: relative;
+    border-radius: 0.90rem;
+    margin: auto;
+    margin-block: 2rem;
+}
+
+.square::after {
+    content: "";
+    width: 50%;
+    height: 50%;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 0.4rem;
+}
+
+
+.card-1 p,
+.card-2 p,
+.card-3 p {
+    width: 80%;
+    margin: auto;
+    line-height: 1.8em;
+    color: #4a5565;
+    font-weight: lighter;
+    font-size: small;
+}
+
+
+.second-section {
+    width: 70%;
+    margin: auto;
+    margin-top: 5rem;
+}
+
+
+.second-section .img {
+    float: left;
+    width: 40%;
+    margin-right: 6rem;
+
+}
+
+.second-section .img img {
+    width: 100%;
+    border-radius: 1rem;
+}
+
+.gym-benefits {
+    float: left;
+    width: 40%;
+    position: relative;
+}
+
+.gym-benefits h4 {
+    margin: 0;
+}
+
+.gym-benefits .gym-benefits-1 p {
+    margin: 0px;
+}
+
+.gym-benefits .gym-benefits-1 h4 {
+    margin: 0px;
+}
+
+
+.gym-benefits .line1 {
+    width: 1%;
+    height: 20%;
+    background-color: black;
+    position: absolute;
+    left: -1rem;
+}
+
+.gym-benefits .line2 {
+    width: 1%;
+    height: 30%;
+    background-color: black;
+    position: absolute;
+    left: -1rem;
+}
+
+.gym-benefits .line3 {
+    width: 1%;
+    height: 30%;
+    background-color: black;
+    position: absolute;
+    left: -1rem;
+}
+
+.gym-benefits-header h2 {
+    font-size: 1.875rem;
+    font-weight: 700;
+    line-height: 1.5em;
+    color: black;
+    margin: 0;
+}
+
+.member-section {
+    margin-top: 5rem;
+    padding-block: 5rem;
+    background-color: #f9fafb;
+    width: 100%;
+}
+
+
+.member-card {
+    float: left;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    width: 28%;
+    height: 18rem;
+    margin-right: 4rem;
+    text-align: center;
+}
+
+.member-header-content {
+    text-align: center;
+}
+
+
+.member-img {
+    width: 20%;
+    height: 20%;
+    border-radius: 50%;
+    float: left;
+}
+
+.member-details {
+    float: left;
+    width: 70%;
+    text-align: left;
+    margin-left: 1rem;
+}
+
+.member-details h4 {
+    padding-bottom: 0.5rem;
+    font-size: 1.125rem;
+    margin: 0;
+    font-weight: bold;
+}
+
+.member-details p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.member-comment p {
+    width: 80%;
+    margin: auto;
+    line-height: 1.8em;
+    color: #4a5565;
+    font-size: 1rem;
+
+}
+
+.member-img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.member-information {
+    float: left;
+    padding: 2rem;
+}
+
+.statistics-section {
+    width: 70%;
+    margin: auto;
+    background-color: #f1f5f9;
+    margin-top: 5rem;
+    border-radius: 1rem;
+    border: 1px solid #e2e8f0;
+
+
+}
+
+
+.trainer-box {
+    float: left;
+    width: 25%;
+    text-align: center;
+    margin-block: 3rem;
+}
+
+.trainer-box h3 {
+    margin: 0.5rem;
+    font-size: 2rem;
+}
+
+.trainer-box p {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: lighter;
+}
+
+
+.membership-section h2 {
+    font-size: 2.25rem;
+
+}
+
+.membership-section p {
+    font-size: 1.25rem;
+    font-weight: 300;
+    line-height: 2rem;
+    width: 35%;
+    margin: auto;
+}
+
+
+.membership-form {
+    width: 50%;
+    margin: auto;
+    margin-top: 5rem;
+    background-color: #f9fafb;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    position: relative;
+    border-radius: 1rem;
+}
+
+
+
+.membership-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+
+.membership-form input {
+    display: block;
+    width: 100%;
+    margin-bottom: 1.5rem;
+    padding: 0.5rem;
+    box-sizing: border-box;
+    background-color: transparent;
+    border: 1px solid gray;
+    border-radius: 0.5rem;
+    height: 3.5rem;
+}
+
+.form-group-name {
+    float: left;
+    width: 45%;
+    margin: auto;
+}
+
+.name-section .lastname {
+    float: right;
+    margin-left: 40px;
+}
+
+form {
+    width: 80%;
+    margin: auto;
+    padding-top: 2rem;
+}
+
+
+.name-label {
+    margin-right: 40px;
+}
+
+
+.membership-form select {
+    width: 100%;
+    margin-bottom: 1.5rem;
+    padding: 0.5rem;
+    box-sizing: border-box;
+    background-color: transparent;
+    border: 1px solid gray;
+    border-radius: 0.5rem;
+    height: 3.5rem;
+}
+
+.membership-form .goals {
+    height: 5rem;
+}
+
+
+.submit-btn {
+    padding: 1rem 2rem;
+    border-radius: 0.6rem;
+    border: none;
+    font-size: 1.2rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin-right: 1rem;
+    color: white;
+    background-color: black;
+    width: 100%;
+}
+
+.policy p {
+    font-size: 0.875rem;
+    color: #4a5565;
+    text-align: center;
+    margin-top: 2rem;
+    width: 100%;
+    padding-bottom: 2rem;
+}
+
+
+
+footer {
+    background-color: #101828;
+    margin-top: 5rem;
+}
+
+footer h4,
+footer h5,
+footer h6 {
+    color: white;
+
+}
+
+footer h4 {
+    font-size: 2rem;
+    padding-bottom: 1rem;
+    margin: 0;
+}
+
+footer h5 {
+    font-size: 1.1rem;
+    margin: 0;
+    padding: 0;
+}
+
+footer a,
+footer p {
+    color: gray;
+    text-decoration: none;
+}
+
+footer li {
+    list-style: none;
+}
+
+.footer-section {
+    width: 70%;
+    margin: auto;
+    padding-top: 5rem;
+}
+
+.footer-description {
+    float: left;
+    width: 40%;
+    margin-right: 5%;
+
+}
+
+.footer-description p {
+    width: 100%;
+    margin: 0;
+    line-height: 1.8em;
+    color: gray;
+    font-size: 1rem;
+}
+
+.footer-links {
+    float: left;
+    width: 20%;
+    margin-right: 5%;
+    margin: 0;
+}
+
+.footer-links ul {
+    padding: 0;
+}
+
+.footer-links ul li {
+    padding-bottom: 1rem;
+}
+
+.footer-contact {
+    float: left;
+    width: 20%;
+    margin-right: 5%;
+}
+
+.footer-contact h5 {
+    padding-bottom: 1rem;
+}
+
+.footer-contact .address-title,
+.footer-contact .phone-title,
+.footer-contact .hours-title {
+    font-size: 1rem;
+    padding-bottom: 0.3rem;
+    color: white;
+}
+
+.footer-social {
+    float: left;
+    width: 20%;
+}
+
+.line {
+    width: 100%;
+    height: 1px;
+    background-color: gray;
+    margin-top: 5rem;
+}
+
+.copyright-text {
+    float: left;
+    margin-top: 2rem;
+    width: 50%;
+}
+
+.copyright-links {
+    float: right;
+    margin-top: 2rem;
+    width: 50%;
+}
+
+.copyright-links li {
+    float: right;
+    margin-right: 1rem;
+}
+
+.footer-social {
+    float: left;
+    width: 100%;
+}
+
+.footer-social li {
+    float: left;
+    padding-right: 1rem;
+}
+
+.footer-social ul {
+    padding: 0;
+}
